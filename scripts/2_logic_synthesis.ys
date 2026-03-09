@@ -1,0 +1,36 @@
+# -----------------------------------------------------------------------------
+# Stage: Logic Synthesis
+# Tool: Yosys
+# Description: Converts RTL (code_converter.v) into a gate-level netlist using SKY130
+# -----------------------------------------------------------------------------
+
+# Read Verilog source
+read_verilog ../code_converter.v
+
+# Elaborate the top-level module
+hierarchy -check -top Code_Converter
+
+# Convert high-level behavioral constructs to internal representations
+proc
+opt
+fsm
+opt
+memory
+opt
+
+# Map internal register types to basic logic
+techmap
+opt
+
+# Map flip-flops to SKY130 technology library
+dfflibmap -liberty $::env(PDK_ROOT)/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+
+# Map combinatorial logic to SKY130 technology library
+abc -liberty $::env(PDK_ROOT)/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib -script +strash;scorr;ifraig;retime,{D};strash;dch,-f;map,-M,1,{D}
+
+# Clean up the netlist
+opt_clean -purge
+
+# Write the synthesized gate-level netlist
+write_verilog synth_netlist.v
+stat

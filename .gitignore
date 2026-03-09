@@ -1,0 +1,10 @@
+# Simulation outputs
+sim.vvp
+dump.vcd
+
+# OpenLane run outputs
+runs/
+
+# Editor backups
+*~
+*.swp
