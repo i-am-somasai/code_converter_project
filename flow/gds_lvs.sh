@@ -87,7 +87,7 @@ if [ "$SKIP_EXT" != "1" ]; then
     fi
     echo "=== Step 2: Netgen LVS ==="
     LVS_START="$(date +%s)"
-    netgen -batch source flow/netgen_lvs.tcl </dev/null
+    SPICE_IN="$SPICE_OUT" MAGIC_EXT_USE_GDS=1 netgen -batch source flow/netgen_lvs.tcl </dev/null
     LVS_END="$(date +%s)"
     echo "Netgen elapsed: $((LVS_END - LVS_START)) s"
     if [ -f "$LVS_RPT" ]; then
