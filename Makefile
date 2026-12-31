@@ -97,10 +97,8 @@ signoff:
 gds: signoff
 
 render:
-	@test -f build/magic/Code_Converter.gds || { echo "ERROR: Run 'make signoff' first." >&2; exit 1; }
-	PDK_ROOT="$$(dirname "$(PDK_DIR)")" PDK_DIR="$(PDK_DIR)" DESIGN_NAME="Code_Converter" \
-	GDS_IN="build/magic/Code_Converter.gds" OUT_SVG="reports/layout.svg" \
-	$(MAGIC) -noconsole -dnull -rcfile "$(PDK_DIR)/libs.tech/magic/sky130A.magicrc" flow/render_layout.tcl
+	@test -f build/openroad/route.def || { echo "ERROR: Run 'make pnr' first." >&2; exit 1; }
+	$(PYTHON) flow/def_to_svg.py build/openroad/route.def reports/layout.svg
 
 clean:
 	rm -rf $(BUILD_DIR) sim.vvp dump.vcd obj_dir

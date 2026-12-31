@@ -32,7 +32,14 @@ puts "=== STAGE 0: Read PDK, Netlist & SDC ==="
 set pdk_dir [resolve_sky130_pdk]
 set tech_lef "$pdk_dir/libs.ref/sky130_fd_sc_hd/techlef/sky130_fd_sc_hd__nom.tlef"
 set cell_lef "$pdk_dir/libs.ref/sky130_fd_sc_hd/lef/sky130_fd_sc_hd.lef"
-set lib_file "$pdk_dir/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib"
+set lib_dir "$pdk_dir/libs.ref/sky130_fd_sc_hd/lib"
+array set corner_libs {
+    tt sky130_fd_sc_hd__tt_025C_1v80.lib
+    ss sky130_fd_sc_hd__ss_100C_1v60.lib
+    ff sky130_fd_sc_hd__ff_n40C_1v95.lib
+}
+set run_corners {tt ss ff}
+set lib_file "$lib_dir/$corner_libs(tt)"
 set rcx_rules "$pdk_dir/libs.tech/openlane/rules.openrcx.sky130A.nom.magic"
 
 if {$pdk_dir eq "" || ![file exists $tech_lef] || ![file exists $cell_lef] || ![file exists $lib_file]} {
@@ -48,7 +55,15 @@ file mkdir $OUT_DIR $RPT_DIR
 
 read_lef $tech_lef
 read_lef $cell_lef
-read_liberty $lib_file
+define_corners {*}$run_corners
+foreach cname $run_corners {
+    set cpath "$lib_dir/$corner_libs($cname)"
+    if {![file exists $cpath]} {
+        puts stderr "ERROR: Missing liberty file for corner $cname: $cpath"
+        exit 1
+    }
+    read_liberty -corner $cname $cpath
+}
 read_verilog $SYNTH_NETLIST
 link_design $DESIGN_NAME
 
@@ -160,7 +175,7 @@ set_propagated_clock [all_clocks]
 repair_clock_nets
 detailed_placement
 estimate_parasitics -placement
-repair_timing -setup -hold -hold_margin 0.10
+repair_timing -setup -hold -hold_margin 0.0 -verbose
 detailed_placement
 estimate_parasitics -placement
 puts "Post-CTS Area/Timing:"
@@ -170,14 +185,17 @@ report_worst_slack -min
 puts "STAGE 6 PASS: CTS and timing repair complete."
 
 puts "=== STAGE 7: Global & Detailed Routing ==="
-set_routing_layers -signal met1-met5 -clock met3-met5
+# Route signals and clock on met1-met3 so TritonRoute does not emit short
+# 0.23 um M2M3_PR -> M3M4_PR met3 via-hops (< 0.24 um^2 Magic met3.6 min-area).
+# PDN power stripes remain on met1/met4/met5 with wide met3 landing pads.
+set_routing_layers -signal met1-met3 -clock met1-met3
 global_route -congestion_iterations 50 -verbose
 estimate_parasitics -global_routing
 puts "Post-Global-Route Timing:"
 report_wns
 report_worst_slack -min
 
-detailed_route -bottom_routing_layer met1 -top_routing_layer met5 -droute_end_iter 15 -clean_patches -output_drc "$RPT_DIR/openroad_drc.rpt" -verbose 1
+detailed_route -bottom_routing_layer met1 -top_routing_layer met3 -droute_end_iter 15 -clean_patches -output_drc "$RPT_DIR/openroad_drc.rpt" -verbose 1
 puts "STAGE 7 PASS: Detailed routing complete."
 
 puts "=== STAGE 8: Parasitic Extraction & Final Post-Route STA ==="
@@ -207,9 +225,9 @@ report_wns > "$RPT_DIR/openroad_wns.rpt"
 report_tns > "$RPT_DIR/openroad_tns.rpt"
 report_worst_slack -max > "$RPT_DIR/openroad_wns_slack.rpt"
 report_worst_slack -min > "$RPT_DIR/openroad_whs.rpt"
-report_checks -path_delay max -format full_clock_expanded -digits 3 > "$RPT_DIR/openroad_setup.rpt"
-report_checks -path_delay min -format full_clock_expanded -digits 3 > "$RPT_DIR/openroad_hold.rpt"
-report_power > "$RPT_DIR/openroad_power.rpt"
+report_checks -corner tt -path_delay max -format full_clock_expanded -digits 3 > "$RPT_DIR/openroad_setup.rpt"
+report_checks -corner tt -path_delay min -format full_clock_expanded -digits 3 > "$RPT_DIR/openroad_hold.rpt"
+report_power -corner tt > "$RPT_DIR/openroad_power.rpt"
 write_db "$OUT_DIR/route_pre_fill.odb"
 
 puts "=== STAGE 8b: Filler Placement & Final Exports ==="
