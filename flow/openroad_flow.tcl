@@ -185,14 +185,17 @@ report_worst_slack -min
 puts "STAGE 6 PASS: CTS and timing repair complete."
 
 puts "=== STAGE 7: Global & Detailed Routing ==="
-set_routing_layers -signal met1-met5 -clock met3-met5
+# Route signals and clock on met1-met3 so TritonRoute does not emit short
+# 0.23 um M2M3_PR -> M3M4_PR met3 via-hops (< 0.24 um^2 Magic met3.6 min-area).
+# PDN power stripes remain on met1/met4/met5 with wide met3 landing pads.
+set_routing_layers -signal met1-met3 -clock met1-met3
 global_route -congestion_iterations 50 -verbose
 estimate_parasitics -global_routing
 puts "Post-Global-Route Timing:"
 report_wns
 report_worst_slack -min
 
-detailed_route -bottom_routing_layer met1 -top_routing_layer met5 -droute_end_iter 15 -clean_patches -output_drc "$RPT_DIR/openroad_drc.rpt" -verbose 1
+detailed_route -bottom_routing_layer met1 -top_routing_layer met3 -droute_end_iter 15 -clean_patches -output_drc "$RPT_DIR/openroad_drc.rpt" -verbose 1
 puts "STAGE 7 PASS: Detailed routing complete."
 
 puts "=== STAGE 8: Parasitic Extraction & Final Post-Route STA ==="

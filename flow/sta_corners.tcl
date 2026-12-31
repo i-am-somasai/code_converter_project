@@ -67,7 +67,7 @@ read_db $ODB_FILE
 read_sdc $SDC
 set_propagated_clock [all_clocks]
 
-set_routing_layers -signal met1-met5 -clock met3-met5
+set_routing_layers -signal met1-met3 -clock met1-met3
 global_route -congestion_iterations 50
 estimate_parasitics -global_routing
 puts "--- Parasitic annotation status ---"
