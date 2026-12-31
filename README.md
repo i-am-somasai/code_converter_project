@@ -1,6 +1,6 @@
 # Binary-Gray Code Converter — RTL to GDSII
 
-A complete **RTL-to-GDSII** ASIC design project implementing a bidirectional **Binary ↔ Gray Code Converter** using the open-source **SkyWater SKY130** PDK. The project walks through every stage of the digital VLSI physical design flow — from behavioral Verilog RTL, through logic synthesis, placement, routing, and timing closure, all the way to the final GDSII tape-out file ready for fabrication.
+A complete **RTL-to-GDSII** ASIC design project implementing a bidirectional **Binary ↔ Gray Code Converter** using the open-source **SkyWater SKY130** PDK. The project walks through every stage of the digital VLSI physical design flow — from behavioral Verilog RTL, through logic synthesis, placement, routing, and timing closure, all the way to GDSII layout generation (for educational use; not submitted to a foundry or fabrication-signed-off).
 
 ---
 
@@ -52,7 +52,7 @@ The design uses a **Data Path Unit (DPU)** methodology with two separate modules
 ## Folder Structure
 
 ```
-Binary-Gray-Code-Converter-RTL2GDSII/
+code_converter_project/
 ├── code_converter.v           # RTL design (top module + Data_Path + Control_Unit)
 ├── tb_code_converter.v        # Exhaustive testbench (512 test vectors)
 ├── config.json                # OpenLane configuration for automated flow
@@ -114,7 +114,7 @@ Binary-Gray-Code-Converter-RTL2GDSII/
 | 10 | `10_physical_verification.sh` | Magic + Netgen | Runs DRC (Design Rule Check) via Magic to verify foundry manufacturing rules, and LVS (Layout vs. Schematic) via Netgen to ensure layout matches the netlist. |
 | 11 | `11_sta.tcl` | OpenSTA | Performs signoff Static Timing Analysis — checks setup time, hold time, max slew, max capacitance, and max fanout violations using extracted parasitics. |
 | 12 | `12_signoff_checks.tcl` | OpenROAD | Generates final signoff reports: die area, core utilization, power consumption (dynamic + leakage), floating nets, and antenna violations. |
-| 13 | `13_gds_generation.tcl` | Magic | Streams the final routed DEF layout into **GDSII** binary format — the tape-out file sent to the semiconductor foundry for chip fabrication. |
+| 13 | `13_gds_generation.tcl` | Magic | Streams the final routed DEF layout into **GDSII** binary format (educational layout output; not submitted to a foundry for fabrication). |
 
 ---
 
@@ -144,8 +144,8 @@ All tools are **open-source** and can be installed automatically using the provi
 
 ```bash
 # Clone this repository
-git clone https://github.com/i-am-somasai/Binary-Gray-Code-Converter-RTL2GDSII.git
-cd Binary-Gray-Code-Converter-RTL2GDSII
+git clone https://github.com/i-am-somasai/code_converter_project.git
+cd code_converter_project
 
 # Install Docker + OpenLane + SKY130 PDK (one-time setup)
 chmod +x install_eda.sh
@@ -178,7 +178,7 @@ gtkwave dump.vcd
 cd ~/OpenLane
 make mount
 # Inside the Docker container:
-./flow.tcl -design /path/to/Binary-Gray-Code-Converter-RTL2GDSII
+./flow.tcl -design /path/to/code_converter_project
 ```
 
 #### Option B: Step-by-Step (Manual)
@@ -262,7 +262,7 @@ magic -dnull -noconsole 13_gds_generation.tcl
  └───────────┬─────────────┘
              ▼
  ┌─────────────────────────┐
- │   GDSII Generation      │  ← Final tape-out file for foundry
+ │   GDSII Generation      │  ← GDSII layout (not for tape-out)
  └───────────┴─────────────┘
 ```
 

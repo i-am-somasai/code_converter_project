@@ -1,10 +1,40 @@
-# Simulation outputs
-sim.vvp
-dump.vcd
-
-# OpenLane run outputs
+# Build and verification outputs
+build/
 runs/
+obj_dir/
+
+# Simulation artifacts
+*.vvp
+*.vcd
+*.fst
+*.lxt
+*.lxt2
+
+# Formal verification work directories
+*_prove/
+*_cover/
+*_bmc/
+formal_*/
+
+# Synthesis and physical design binaries/outputs
+*.def
+*.odb
+*.spef
+*.gds
+*.gds.gz
+*.mag
+*.ext
+*.spice
+*_synth.v
+*_netlist.v
+*_route.v
+*_route_pwr.v
+
+# Python caches
+__pycache__/
+*.py[cod]
 
 # Editor backups
 *~
 *.swp
+.DS_Store
