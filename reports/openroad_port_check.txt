@@ -1,0 +1,2 @@
+Top-level ports: 21
+Disconnected top-level ports: 0

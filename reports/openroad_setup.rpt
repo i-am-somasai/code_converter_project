@@ -1,0 +1,63 @@
+Startpoint: rst (input port clocked by core_clock)
+Endpoint: _282_ (recovery check against rising-edge clock core_clock)
+Path Group: asynchronous
+Path Type: max
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock core_clock (rise edge)
+   0.000    0.000   clock network delay (propagated)
+   2.000    2.000 v input external delay
+   0.006    2.006 v rst (in)
+   0.536    2.543 v hold3/X (sky130_fd_sc_hd__dlygate4sd3_1)
+   0.899    3.442 v hold1/X (sky130_fd_sc_hd__dlygate4sd3_1)
+   0.136    3.578 ^ _247_/Y (sky130_fd_sc_hd__inv_1)
+   0.568    4.146 ^ hold2/X (sky130_fd_sc_hd__dlygate4sd3_1)
+   0.000    4.146 ^ _282_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+            4.146   data arrival time
+
+  10.000   10.000   clock core_clock (rise edge)
+   0.000   10.000   clock source latency
+   0.000   10.000 ^ clk (in)
+   0.111   10.111 ^ clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_4)
+   0.205   10.316 ^ clkbuf_1_1__f_clk/X (sky130_fd_sc_hd__clkbuf_4)
+   0.001   10.316 ^ _282_/CLK (sky130_fd_sc_hd__dfrtp_1)
+  -1.000    9.316   clock uncertainty
+   0.000    9.316   clock reconvergence pessimism
+   0.253    9.569   library recovery time
+            9.569   data required time
+-----------------------------------------------------------
+            9.569   data required time
+           -4.146   data arrival time
+-----------------------------------------------------------
+            5.423   slack (MET)
+
+
+Startpoint: Start (input port clocked by core_clock)
+Endpoint: Data_out[0] (output port clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock core_clock (rise edge)
+   0.000    0.000   clock network delay (propagated)
+   2.000    2.000 ^ input external delay
+   0.098    2.098 ^ Start (in)
+   0.262    2.360 ^ _252_/X (sky130_fd_sc_hd__and2_4)
+   0.004    2.364 ^ Data_out[0] (out)
+            2.364   data arrival time
+
+  10.000   10.000   clock core_clock (rise edge)
+   0.000   10.000   clock network delay (propagated)
+  -1.000    9.000   clock uncertainty
+   0.000    9.000   clock reconvergence pessimism
+  -2.000    7.000   output external delay
+            7.000   data required time
+-----------------------------------------------------------
+            7.000   data required time
+           -2.364   data arrival time
+-----------------------------------------------------------
+            4.636   slack (MET)
+
+
