@@ -242,6 +242,9 @@ module Control_Unit(
             DONE_ST: begin
                 Done = 1'b1;
             end
+            default: begin
+                // All control outputs already default to 0 above.
+            end
         endcase
     end
 
