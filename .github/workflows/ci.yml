@@ -1,0 +1,62 @@
+name: CI
+
+on:
+  push:
+    branches: [master, main]
+  pull_request:
+    branches: [master, main]
+
+jobs:
+  lint:
+    name: Lint (Verilator)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Verilator
+        run: sudo apt-get update && sudo apt-get install -y verilator
+      - name: Tool version
+        run: verilator --version
+      - name: Run lint
+        run: make lint
+
+  simulate:
+    name: Simulate (Icarus Verilog + Python)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Icarus Verilog and Python
+        run: sudo apt-get update && sudo apt-get install -y iverilog python3
+      - name: Tool versions
+        run: iverilog -V | head -n 1 && python3 --version
+      - name: Run tests
+        run: make test
+      - name: Smoke-test convert CLI
+        run: |
+          make convert MODE=b2g VALUE=0x5A
+          make convert MODE=g2b VALUE=0x77
+
+  formal:
+    name: Formal (SymbiYosys)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Setup OSS CAD Suite
+        uses: YosysHQ/setup-oss-cad-suite@v4
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Tool versions
+        run: yosys -V && sby --version && yices --version | head -n 1
+      - name: Run formal verification
+        run: make formal
+
+  synthesize:
+    name: Generic Synthesis (Yosys)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Yosys
+        run: sudo apt-get update && sudo apt-get install -y yosys
+      - name: Tool version
+        run: yosys -V
+      - name: Run generic synthesis
+        run: yosys -p "read_verilog code_converter.v; synth -top Code_Converter; check -assert; stat"
