@@ -50,11 +50,11 @@ convert: $(SIM_BIN)
 	@if [ -n "$(BIN)" ]; then \
 		PY_OUT="$$($(PYTHON) python/golden_model.py "$(MODE)" "0b$(BIN)")" || exit 1; \
 		echo "Python: $$PY_OUT"; \
-		$(VVP) $(SIM_BIN) +MODE=$(MODE) +BIN=$(BIN) +VCD=/dev/null; \
+		$(VVP) $(SIM_BIN) +MODE=$(MODE) +BIN=$(BIN) +NOVCD; \
 	else \
 		PY_OUT="$$($(PYTHON) python/golden_model.py "$(MODE)" "$(VALUE)")" || exit 1; \
 		echo "Python: $$PY_OUT"; \
-		$(VVP) $(SIM_BIN) +MODE=$(MODE) +VALUE=$(VALUE) +VCD=/dev/null; \
+		$(VVP) $(SIM_BIN) +MODE=$(MODE) +VALUE=$(VALUE) +NOVCD; \
 	fi
 
 clean:
