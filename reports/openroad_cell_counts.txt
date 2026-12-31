@@ -1,7 +1,7 @@
-Total instances: 467
-Logic + FF cells: 239
+Total instances: 444
+Logic + FF cells: 256
 CTS clock buffers: 3
 Tie cells (conb_1): 0
 Tap cells (tapvpwrvgnd_1): 44
 Endcap decap cells (decap_3): 40
-Filler cells (fill_*): 141
+Filler cells (fill_*): 101
