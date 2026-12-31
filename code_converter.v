@@ -8,6 +8,12 @@ module Code_Converter(
     input [7:0] Data_in,
     output [7:0] Data_out,
     output Done
+`ifdef FORMAL
+    , output [3:0] f_state
+    , output [2:0] f_count_shadow
+    , output [2:0] f_count
+    , output [7:0] f_r2
+`endif
 );
 
     wire R1_in, R1_out, R2_in, R2_out, R3_in, R3_out, R4_in, R4_out;
@@ -29,6 +35,10 @@ module Code_Converter(
         .Done(Done),
         .load_count(load_count),
         .dec_count(dec_count)
+`ifdef FORMAL
+        , .f_state(f_state)
+        , .f_count_shadow(f_count_shadow)
+`endif
     );
     
     Data_Path dp (
@@ -47,6 +57,10 @@ module Code_Converter(
         .Data_in(Data_in),
         .Start(Start),
         .Data_out(Data_out)
+`ifdef FORMAL
+        , .f_count(f_count)
+        , .f_r2(f_r2)
+`endif
     );
 
 endmodule
@@ -60,6 +74,10 @@ module Data_Path(
     input [7:0] Data_in,
     input Start,
     output [7:0] Data_out
+`ifdef FORMAL
+    , output [2:0] f_count
+    , output [7:0] f_r2
+`endif
 );
     reg [7:0] R1;
     reg [7:0] R2;
@@ -120,6 +138,11 @@ module Data_Path(
     
     // Output driven to 0 when inactive (no tri-state, ASIC-friendly)
     assign Data_out = Start ? R2 : 8'b00000000;
+
+`ifdef FORMAL
+    assign f_count = count;
+    assign f_r2    = R2;
+`endif
     
 endmodule
 
@@ -139,6 +162,10 @@ module Control_Unit(
     output reg Done,
     output reg load_count,
     output reg dec_count
+`ifdef FORMAL
+    , output [3:0] f_state
+    , output [2:0] f_count_shadow
+`endif
 );
 
     // localparam prevents accidental override from instantiation
@@ -247,5 +274,10 @@ module Control_Unit(
             end
         endcase
     end
+
+`ifdef FORMAL
+    assign f_state        = state;
+    assign f_count_shadow = count_shadow;
+`endif
 
 endmodule

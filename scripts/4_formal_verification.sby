@@ -1,25 +1,28 @@
 # -----------------------------------------------------------------------------
 # Stage: Formal Verification
 # Tool: SymbiYosys (sby)
-# Description: Formally proves mathematical assertions/properties of the RTL design.
+# Usage (from repository root): make formal
+# Canonical config: formal/code_converter.sby
 # -----------------------------------------------------------------------------
 
+[tasks]
+prove
+cover
+
 [options]
-# Proof mode (bmc = Bounded Model Check or prove = unbounded check)
-mode prove
-# Depth of bounded model check
-depth 20 
+prove: mode prove
+prove: depth 36
+cover: mode cover
+cover: depth 40
 
 [engines]
-# Use the smt bmc engine with yices backend
-smtbmc yices 
+prove: abc pdr
+cover: smtbmc yices
 
 [script]
-# Read Verilog
-read -formal code_converter.v
-# Prepare the target module for formal checks
-prep -top Code_Converter
+read -formal -DFORMAL code_converter.v code_converter_formal.v
+prep -top code_converter_formal
 
 [files]
-# Files required for the check
-../code_converter.v
+code_converter.v
+formal/code_converter_formal.v
