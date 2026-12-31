@@ -98,7 +98,7 @@ gds: signoff
 
 render:
 	@test -f build/magic/Code_Converter.gds || { echo "ERROR: Run 'make signoff' first." >&2; exit 1; }
-	PDK_DIR="$(PDK_DIR)" DESIGN_NAME="Code_Converter" \
+	PDK_ROOT="$$(dirname "$(PDK_DIR)")" PDK_DIR="$(PDK_DIR)" DESIGN_NAME="Code_Converter" \
 	GDS_IN="build/magic/Code_Converter.gds" OUT_SVG="reports/layout.svg" \
 	$(MAGIC) -noconsole -dnull -rcfile "$(PDK_DIR)/libs.tech/magic/sky130A.magicrc" flow/render_layout.tcl
 

@@ -55,7 +55,8 @@ command -v netgen >/dev/null 2>&1 || { echo "ERROR: netgen not found in PATH." >
 
 mkdir -p build/magic reports "$EXT_DIR"
 
-export PDK_DIR DESIGN_NAME DEF_FILE GDS_OUT SPICE_OUT DRC_RPT EXT_DIR VERILOG_IN LVS_RPT SKIP_DRC SKIP_EXT
+PDK_ROOT="$(dirname "$PDK_DIR")"
+export PDK_ROOT PDK_DIR DESIGN_NAME DEF_FILE GDS_OUT SPICE_OUT DRC_RPT EXT_DIR VERILOG_IN LVS_RPT SKIP_DRC SKIP_EXT
 
 echo "=== Tool versions ==="
 echo "magic:  $(magic --version </dev/null)"
