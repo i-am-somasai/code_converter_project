@@ -1,0 +1,36 @@
+Code_Converter Multi-Corner Static Timing Analysis Summary
+=========================================================
+Database: build/openroad/route_pre_fill.odb
+SDC: sdc/code_converter.sdc (100.0 MHz / 10.000 ns period, 1.000 ns uncertainty)
+Parasitics: nominal global-route estimation (NOT multi-corner RC extraction)
+Unannotated drivers: 1 (clkload0/Y dummy clock load buffer)
+
+Corner | Library                               | Setup Slack (ns) | Recovery (ns) | Hold Slack (ns) | Removal (ns) | DRV Violators
+-------+---------------------------------------+------------------+---------------+-----------------+--------------+--------------
+tt     | sky130_fd_sc_hd__tt_025C_1v80.lib     | +4.636 (MET)     | +5.423 (MET)  | +0.191 (MET)    | +0.425 (MET) | 0
+ss     | sky130_fd_sc_hd__ss_100C_1v60.lib     | +1.266 (MET)     | +3.782 (MET)  | +0.460 (MET)    | +1.405 (MET) | 0
+ff     | sky130_fd_sc_hd__ff_n40C_1v95.lib     | +4.753 (MET)     | +5.921 (MET)  | -0.225 (VIOL)   | +0.138 (MET) | 0
+
+Validation against OpenROAD Stage 8 (openroad_setup.rpt / openroad_hold.rpt):
+- Stage 8 tt setup slack: +4.636 ns vs sta_corners.tcl tt: +4.636 ns (delta = 0.000 ns, tolerance <= 0.002 ns)
+- Stage 8 tt hold  slack: +0.191 ns vs sta_corners.tcl tt: +0.191 ns (delta = 0.000 ns, tolerance <= 0.002 ns)
+
+Worst setup paths:
+- tt: Start -> Data_out[0] (arrival 2.364 ns, required 7.000 ns, slack +4.636 ns)
+- ss: _173_ -> _272_       (arrival 8.162 ns, required 9.428 ns, slack +1.266 ns)
+- ff: Start -> Data_out[0] (arrival 2.247 ns, required 7.000 ns, slack +4.753 ns)
+
+Worst hold paths:
+- tt: _167_ -> _167_       (arrival 1.468 ns, required 1.278 ns, slack +0.191 ns)
+- ss: Start -> Data_out[6] (arrival 0.960 ns, required 0.500 ns, slack +0.460 ns)
+- ff: _167_ -> _167_       (arrival 0.968 ns, required 1.193 ns, slack -0.225 ns, VIOLATED)
+
+Finding:
+- ff (-40C, 1.95V) has a -0.225 ns hold violation on the single FF self-loop _167_ -> _167_.
+  Cause: repair_timing -hold -hold_margin 0.10 ran at the single tt corner only, while
+  sdc/code_converter.sdc applies a large 1.000 ns clock uncertainty. Multi-corner hold
+  repair (or a larger hold margin) would close ff hold, but this run keeps the baseline
+  100 MHz flow output unchanged so the finding is visible.
+
+Estimated Fmax at ss (including 1.000 ns clock uncertainty):
+- T_min = 10.000 - 1.266 = 8.734 ns -> Fmax = 1000 / 8.734 = 114.50 MHz

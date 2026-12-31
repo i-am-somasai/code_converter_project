@@ -1,0 +1,242 @@
+13. Executing LTP pass (find longest path).
+Warning: Detected loop at \cu.state [2] in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1072 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n119 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1076 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1084 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n119 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1100 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n113 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1104 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1112 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1116 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1120 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n112 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1124 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n112 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1128 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1072 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1080 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1072 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n119 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1076 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1084 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n119 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1100 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n113 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1104 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1112 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1116 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1120 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n112 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1124 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n112 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1128 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1072 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1092 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n140 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n135 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1080 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1072 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n119 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1076 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1084 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n119 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1100 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n113 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1104 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1112 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1116 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1120 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n112 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1124 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n112 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1128 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1072 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1092 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n140 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n135 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n158 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1136 in Code_Converter
+Warning: Detected loop at \cu.state [2] in Code_Converter
+Warning: Detected loop at $flatten\cu.$abc$1140$auto$rtlil.cc:3444:MuxGate$1036 in Code_Converter
+Warning: Detected loop at \R4_in in Code_Converter
+Warning: Detected loop at \cu.state [2] in Code_Converter
+Warning: Detected loop at $flatten\cu.$abc$1140$new_n63 in Code_Converter
+Warning: Detected loop at $flatten\cu.$abc$1140$new_n37 in Code_Converter
+Warning: Detected loop at \cu.state [2] in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1072 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n119 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1076 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1084 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n119 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1100 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n113 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1104 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1112 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1116 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1120 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n112 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1124 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n112 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1128 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1072 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1080 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1072 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n119 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1076 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1084 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n119 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1100 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n113 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1104 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1112 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1116 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1120 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n112 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1124 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n112 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1128 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1072 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1092 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n140 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n135 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1080 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1072 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n119 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1076 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1084 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n119 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1100 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n113 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1104 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1112 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1116 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1120 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n112 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1124 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n112 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1128 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1072 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1092 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n140 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n135 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n158 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1136 in Code_Converter
+Warning: Detected loop at \cu.state [2] in Code_Converter
+Warning: Detected loop at $flatten\cu.$abc$1140$new_n63 in Code_Converter
+Warning: Detected loop at $flatten\cu.$abc$1140$auto$rtlil.cc:3444:MuxGate$1044 in Code_Converter
+Warning: Detected loop at $flatten\cu.$abc$1140$new_n55 in Code_Converter
+Warning: Detected loop at $flatten\cu.$abc$1140$auto$rtlil.cc:3444:MuxGate$1048 in Code_Converter
+Warning: Detected loop at $flatten\cu.$abc$1140$auto$rtlil.cc:3444:MuxGate$1052 in Code_Converter
+Warning: Detected loop at $flatten\cu.$abc$1140$auto$rtlil.cc:3444:MuxGate$1052 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1056 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1060 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1064 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1068 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1088 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1096 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1108 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1132 in Code_Converter
+Warning: Detected loop at $flatten\cu.$abc$1140$new_n61 in Code_Converter
+Warning: Detected loop at $flatten\cu.$abc$1140$auto$rtlil.cc:3444:MuxGate$1032 in Code_Converter
+Warning: Detected loop at $flatten\cu.$abc$1140$auto$rtlil.cc:3444:MuxGate$1040 in Code_Converter
+Warning: Detected loop at $flatten\cu.$abc$1140$auto$rtlil.cc:3444:MuxGate$1036 in Code_Converter
+Warning: Detected loop at $flatten\cu.$abc$1140$new_n66 in Code_Converter
+Warning: Detected loop at $flatten\cu.$abc$1140$auto$rtlil.cc:3444:MuxGate$1036 in Code_Converter
+Warning: Detected loop at \Done in Code_Converter
+Warning: Detected loop at \Done in Code_Converter
+Warning: Detected loop at $flatten\cu.$abc$1140$auto$rtlil.cc:3444:MuxGate$1036 in Code_Converter
+Warning: Detected loop at \R4_in in Code_Converter
+Warning: Detected loop at $flatten\cu.$abc$1140$new_n37 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1080 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1072 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n119 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1076 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1084 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n119 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1100 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n113 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1104 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1112 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1116 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1120 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n112 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1124 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n112 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1128 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1072 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1092 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n140 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n135 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$new_n158 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1136 in Code_Converter
+Warning: Detected loop at \cu.state [2] in Code_Converter
+Warning: Detected loop at $flatten\cu.$abc$1140$new_n63 in Code_Converter
+Warning: Detected loop at $flatten\cu.$abc$1140$auto$rtlil.cc:3444:MuxGate$1044 in Code_Converter
+Warning: Detected loop at $flatten\cu.$abc$1140$new_n55 in Code_Converter
+Warning: Detected loop at $flatten\cu.$abc$1140$auto$rtlil.cc:3444:MuxGate$1048 in Code_Converter
+Warning: Detected loop at $flatten\cu.$abc$1140$auto$rtlil.cc:3444:MuxGate$1052 in Code_Converter
+Warning: Detected loop at $flatten\cu.$abc$1140$auto$rtlil.cc:3444:MuxGate$1052 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1056 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1060 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1064 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1068 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1088 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1096 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1108 in Code_Converter
+Warning: Detected loop at $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1132 in Code_Converter
+Warning: Detected loop at $flatten\cu.$abc$1140$new_n61 in Code_Converter
+Warning: Detected loop at $flatten\cu.$abc$1140$auto$rtlil.cc:3444:MuxGate$1032 in Code_Converter
+Warning: Detected loop at $flatten\cu.$abc$1140$auto$rtlil.cc:3444:MuxGate$1040 in Code_Converter
+Warning: Detected loop at $flatten\cu.$abc$1140$auto$rtlil.cc:3444:MuxGate$1036 in Code_Converter
+Warning: Detected loop at $flatten\cu.$abc$1140$new_n66 in Code_Converter
+Warning: Detected loop at $flatten\cu.$abc$1140$auto$rtlil.cc:3444:MuxGate$1036 in Code_Converter
+Warning: Detected loop at \Done in Code_Converter
+Warning: Detected loop at \Done in Code_Converter
+
+Longest topological path in Code_Converter (length=43):
+    0: \rst
+    1: $flatten\cu.$abc$1140$auto$rtlil.cc:3435:NotGate$1030 (via $flatten\cu.$abc$1140$blif$1140$47)
+    2: \cu.state [2] (via $flatten\cu.$auto$ff.cc:337:slice$646)
+    3: $flatten\cu.$abc$1140$new_n36 (via $flatten\cu.$abc$1140$blif$1140$2)
+    4: \Done (via $flatten\cu.$abc$1140$blif$1140$20)
+    5: $flatten\cu.$abc$1140$new_n65 (via $flatten\cu.$abc$1140$blif$1140$31)
+    6: $flatten\cu.$abc$1140$new_n66 (via $flatten\cu.$abc$1140$blif$1140$32)
+    7: $flatten\cu.$abc$1140$auto$rtlil.cc:3444:MuxGate$1036 (via $flatten\cu.$abc$1140$blif$1140$33)
+    8: \cu.state [0] (via $flatten\cu.$auto$ff.cc:337:slice$644)
+    9: $flatten\cu.$abc$1140$new_n38 (via $flatten\cu.$abc$1140$blif$1140$4)
+   10: \R4_in (via $flatten\cu.$abc$1140$blif$1140$5)
+   11: $flatten\cu.$abc$1140$new_n63 (via $flatten\cu.$abc$1140$blif$1140$29)
+   12: $flatten\cu.$abc$1140$auto$rtlil.cc:3444:MuxGate$1040 (via $flatten\cu.$abc$1140$blif$1140$34)
+   13: \cu.state [1] (via $flatten\cu.$auto$ff.cc:337:slice$645)
+   14: $flatten\cu.$abc$1140$new_n37 (via $flatten\cu.$abc$1140$blif$1140$3)
+   15: $flatten\cu.$abc$1140$new_n41 (via $flatten\cu.$abc$1140$blif$1140$7)
+   16: $flatten\cu.$abc$1140$auto$rtlil.cc:3444:MuxGate$1044 (via $flatten\cu.$abc$1140$blif$1140$35)
+   17: \cu.state [3] (via $flatten\cu.$auto$ff.cc:337:slice$647)
+   18: $flatten\cu.$abc$1140$new_n43 (via $flatten\cu.$abc$1140$blif$1140$9)
+   19: \cu.dec_count (via $flatten\cu.$abc$1140$blif$1140$10)
+   20: $flatten\dp.$abc$1139$new_n158 (via $flatten\dp.$abc$1139$blif$1139$66)
+   21: $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1136 (via $flatten\dp.$abc$1139$blif$1139$67)
+   22: \dp.count [0] (via $flatten\dp.$auto$ff.cc:337:slice$332)
+   23: $flatten\dp.$abc$1139$new_n93 (via $flatten\dp.$abc$1139$blif$1139$1)
+   24: $flatten\dp.$abc$1139$new_n133 (via $flatten\dp.$abc$1139$blif$1139$41)
+   25: $flatten\dp.$abc$1139$new_n135 (via $flatten\dp.$abc$1139$blif$1139$43)
+   26: $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1080 (via $flatten\dp.$abc$1139$blif$1139$44)
+   27: \dp.count [1] (via $flatten\dp.$auto$ff.cc:337:slice$333)
+   28: $flatten\dp.$abc$1139$new_n111 (via $flatten\dp.$abc$1139$blif$1139$19)
+   29: $flatten\dp.$abc$1139$new_n134 (via $flatten\dp.$abc$1139$blif$1139$42)
+   30: $flatten\dp.$abc$1139$new_n140 (via $flatten\dp.$abc$1139$blif$1139$48)
+   31: $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1092 (via $flatten\dp.$abc$1139$blif$1139$50)
+   32: \dp.count [2] (via $flatten\dp.$auto$ff.cc:337:slice$334)
+   33: $flatten\dp.$abc$1139$new_n107 (via $flatten\dp.$abc$1139$blif$1139$15)
+   34: $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1072 (via $flatten\dp.$abc$1139$blif$1139$36)
+   35: \dp.R2 [6] (via $flatten\dp.$auto$ff.cc:337:slice$344)
+   36: $flatten\dp.$abc$1139$new_n112 (via $flatten\dp.$abc$1139$blif$1139$20)
+   37: $flatten\dp.$abc$1139$new_n113 (via $flatten\dp.$abc$1139$blif$1139$21)
+   38: $flatten\dp.$abc$1139$new_n119 (via $flatten\dp.$abc$1139$blif$1139$27)
+   39: $flatten\dp.$abc$1139$new_n127 (via $flatten\dp.$abc$1139$blif$1139$35)
+   40: $flatten\dp.$abc$1139$auto$rtlil.cc:3444:MuxGate$1076 (via $flatten\dp.$abc$1139$blif$1139$40)
+   41: \dp.R2 [3] (via $flatten\dp.$auto$ff.cc:337:slice$341)
+   42: $flatten\dp.$abc$1139$new_n115 (via $flatten\dp.$abc$1139$blif$1139$23)
+   43: $flatten\dp.$abc$1139$new_n116 (via $flatten\dp.$abc$1139$blif$1139$24)

@@ -1,0 +1,58 @@
+Top-level port check: 21 ports, 0 disconnected.
+Design area 1488 u^2 48% utilization.
+Design area 1628 u^2 52% utilization.
+Design area 2421 u^2 78% utilization.
+Total wire length = 5111 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 2538 um.
+Total wire length on LAYER met2 = 2440 um.
+Total wire length on LAYER met3 = 93 um.
+Total wire length on LAYER met4 = 39 um.
+Total wire length on LAYER met5 = 0 um.
+Total number of vias = 1526.
+Total wire length = 5040 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 2507 um.
+Total wire length on LAYER met2 = 2397 um.
+Total wire length on LAYER met3 = 105 um.
+Total wire length on LAYER met4 = 29 um.
+Total wire length on LAYER met5 = 0 um.
+Total number of vias = 1508.
+Total wire length = 5028 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 2521 um.
+Total wire length on LAYER met2 = 2412 um.
+Total wire length on LAYER met3 = 64 um.
+Total wire length on LAYER met4 = 29 um.
+Total wire length on LAYER met5 = 0 um.
+Total number of vias = 1505.
+Total wire length = 5020 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 2264 um.
+Total wire length on LAYER met2 = 2377 um.
+Total wire length on LAYER met3 = 304 um.
+Total wire length on LAYER met4 = 74 um.
+Total wire length on LAYER met5 = 0 um.
+Total number of vias = 1597.
+Total wire length = 5007 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 2213 um.
+Total wire length on LAYER met2 = 2371 um.
+Total wire length on LAYER met3 = 337 um.
+Total wire length on LAYER met4 = 84 um.
+Total wire length on LAYER met5 = 0 um.
+Total number of vias = 1601.
+Total wire length = 5007 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 2213 um.
+Total wire length on LAYER met2 = 2371 um.
+Total wire length on LAYER met3 = 337 um.
+Total wire length on LAYER met4 = 84 um.
+Total wire length on LAYER met5 = 0 um.
+Total number of vias = 1601.
+[INFO ANT-0002] Found 0 net violations.
+[INFO ANT-0001] Found 0 pin violations.
+Design area 2421 u^2 78% utilization.
+[INFO DPL-0001] Placed 141 filler instances.
+Design area 2421 u^2 78% utilization.
+Design area 2421 u^2 78% utilization.
