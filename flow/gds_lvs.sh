@@ -58,8 +58,9 @@ mkdir -p build/magic reports "$EXT_DIR"
 export PDK_DIR DESIGN_NAME DEF_FILE GDS_OUT SPICE_OUT DRC_RPT EXT_DIR VERILOG_IN LVS_RPT SKIP_DRC SKIP_EXT
 
 echo "=== Tool versions ==="
-echo "magic:  $(magic --version)"
-echo "netgen: $(netgen -batch quit 2>&1 | head -n 1)"
+echo "magic:  $(magic --version </dev/null)"
+NETGEN_OUT="$(netgen -batch quit </dev/null 2>&1 || true)"
+echo "netgen: $(printf '%s\n' "$NETGEN_OUT" | sed -n '1p')"
 
 echo "=== Step 1: Magic GDS stream-out / DRC / SPICE extraction ==="
 MAGIC_START="$(date +%s)"
@@ -85,7 +86,7 @@ if [ "$SKIP_EXT" != "1" ]; then
     fi
     echo "=== Step 2: Netgen LVS ==="
     LVS_START="$(date +%s)"
-    netgen -batch source flow/netgen_lvs.tcl
+    netgen -batch source flow/netgen_lvs.tcl </dev/null
     LVS_END="$(date +%s)"
     echo "Netgen elapsed: $((LVS_END - LVS_START)) s"
     if [ -f "$LVS_RPT" ]; then
